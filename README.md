@@ -6,6 +6,8 @@ Lightweight `Result<T>` for C# with full LINQ query syntax support for **sync**,
 [![NuGet Downloads](https://img.shields.io/nuget/dt/QuickResult.svg)](https://www.nuget.org/packages/QuickResult)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/aaroncpina/QuickResult/blob/main/LICENSE)
 
+**Documentation:** [quickresult.net](https://quickresult.net) · [Getting started](https://quickresult.net/getting-started) · [Examples](https://quickresult.net/examples) · [API reference](https://quickresult.net/reference) · [Philosophy](https://quickresult.net/philosophy) · [C# unions](https://quickresult.net/csharp-unions)
+
 ---
 
 ## Why QuickResult?
